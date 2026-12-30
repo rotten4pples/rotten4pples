@@ -15,13 +15,13 @@ ${\color{#b31fd1}✦[strawpage](https://rotten4pple.straw.page/)}$
 > <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/2c4badf9-c7fc-47d2-a186-23233499c611" />
 
 
- ${\color{#b51cbd}⊹ [pronouns](https://en.pronouns.page/@luk1ta)}$
+ ${\color{#b51cbd}⊹[pronouns](https://en.pronouns.page/@luk1ta)}$
 
 
 > <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/aa4d31a7-ada8-4d49-9390-0388ad328920" />
 
 
-${\color{#8e30ab} ࣪˖ [twitter](https://x.com/Itz_suyu)}$
+${\color{#8e30ab}˖[twitter](https://x.com/Itz_suyu)}$
 
 
 
