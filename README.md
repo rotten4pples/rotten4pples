@@ -6,22 +6,12 @@
  ${\color{#8621ad}꒰ . if\ you\ were\ a\ sinner\ i\ could\ make\ you\ believe}$ 
 
 
-> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/0e3df0be-c74b-41b6-aa35-7863694fc8dd" />
+> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/0e3df0be-c74b-41b6-aa35-7863694fc8dd" />  <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/2c4badf9-c7fc-47d2-a186-23233499c611" /> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/aa4d31a7-ada8-4d49-9390-0388ad328920" />
 
 
-${\color{#b31fd1}✦}$[strawpage](https://rotten4pple.straw.page/)
+${\color{#b31fd1}✦}$[strawpage](https://rotten4pple.straw.page/) ${\color{#b51cbd}⊹}$[pronouns](https://en.pronouns.page/@luk1ta) ${\color{#8e30ab}˖}$[twitter](https://x.com/Itz_suyu)
 
 
-> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/2c4badf9-c7fc-47d2-a186-23233499c611" />
-
-
- ${\color{#b51cbd}⊹}$[pronouns](https://en.pronouns.page/@luk1ta)
-
-
-> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/aa4d31a7-ada8-4d49-9390-0388ad328920" />
-
-
-${\color{#8e30ab}˖}$[twitter](https://x.com/Itz_suyu)
 
 
 
